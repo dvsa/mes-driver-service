@@ -31,7 +31,7 @@
   "dependencies": {
     "@dvsa/mes-driver-schema": "^1.0.1",
     "@dvsa/mes-microservice-common": "1.2.0",
-    "@aws-sdk/client-secrets-manager": "^3.1104.0",
+    "@aws-sdk/client-secrets-manager": "^3.1179.0",
     "axios": "1.18.0",
     "joi": "^18.2.3",
     "jwt-decode": "^4.0.0",
