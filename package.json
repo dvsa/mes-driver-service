@@ -33,7 +33,7 @@
     "@dvsa/mes-microservice-common": "1.2.0",
     "@aws-sdk/client-secrets-manager": "^3.1104.0",
     "axios": "1.18.0",
-    "joi": "^18.2.3",
+    "joi": "^18.3.2",
     "jwt-decode": "^4.0.0",
     "qs": "6.15.2"
   },
