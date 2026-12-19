@@ -35,7 +35,7 @@
     "axios": "1.18.0",
     "joi": "^18.2.3",
     "jwt-decode": "^4.0.0",
-    "qs": "6.15.2"
+    "qs": "6.17.1"
   },
   "devDependencies": {
     "@types/aws-lambda": "^8.10.126",
